@@ -1,0 +1,102 @@
+ 
+<img width="512" height="768" alt="image" src="https://github.com/user-attachments/assets/b93e4cfb-585b-4e22-98f5-86feca5edd3b" />
+
+## 1. Hoofdbranches
+### 1.1 main
+
+Bevat altijd de laatst vrijgegeven, stabiele code.
+
+Elke commit op main representeert een release (versie).
+
+Nieuwe software wordt via pull requests naar main gebracht.
+
+### 1.2 develop
+
+Bevat de laatste geïntegreerde functionaliteit die klaarstaat voor de volgende release.
+
+Teamleden werken samen door feature-branches naar develop te mergen via pull requests.
+
+### 1.3 release
+
+Wordt gebruikt om een release voor te bereiden zonder de doorontwikkeling op develop te blokkeren.
+
+Bevat stabiele code die klaar is voor de laatste testfase voor release.
+
+Ondersteunt parallelle releases.
+
+## 2. Ondersteunende branches
+### 2.1 Feature branches
+
+Naamgeving:
+
+feature/<naam>
+
+Doel: parallel ontwikkelen van meerdere features.
+
+Flow:
+
+Branch afsplitsen van develop.
+
+Regelmatig synchroniseren met develop om merge-conflicten te beperken.
+
+Via pull request mergen naar develop.
+
+### 2.2 Release branches
+
+Naamgeving:
+
+release/<versie>
+
+Doel: meerdere releases parallel kunnen voorbereiden.
+
+Flow:
+
+Branch afsplitsen van develop wanneer een release freeze begint.
+
+Alleen bugfixes, documentatie-updates en kleine wijzigingen zijn toegestaan.
+
+Zodra de release klaar is:
+
+Merge naar main (maakt de release officieel).
+
+Merge terug naar develop (om bugfixes terug te brengen).
+
+### 2.3 Hotfix branches
+
+Naamgeving:
+
+hotfix/<versie>
+
+Doel: kritieke problemen oplossen op reeds vrijgegeven software.
+
+Flow:
+
+Branch afsplitsen van main.
+
+Fix uitvoeren.
+
+Mergen:
+
+Terug naar main (snelle release).
+
+Terug naar develop en eventueel naar open release/* branches.
+
+## 3. Pull Requests gebruik
+
+Pull requests worden gebruikt voor:
+
+Features → develop
+
+Release bugfixes → release/<versie>
+
+Hotfixes → main + develop
+
+Final release → main
+
+Elke PR bevat:
+
+Code-review door teamleden
+
+Automatische testen
+
+Mogelijke kwaliteitschecks (linting, security scans)
