@@ -100,3 +100,8 @@ Code-review door teamleden
 Automatische testen
 
 Mogelijke kwaliteitschecks (linting, security scans)
+
+# Voordelen
+Wij hebben gemerkt tijdens het aanhouden van deze branching model dat het wel fijn werkt en je duidelijk weet wat welke branch doet. Het is handig dat feature branches alleen features hebben en dat deze alleen naar development gepushed mogen worden. 
+
+# Nadelen
