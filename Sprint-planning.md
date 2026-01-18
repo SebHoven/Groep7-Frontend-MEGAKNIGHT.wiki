@@ -1,4 +1,4 @@
-****___``___****# Sprint 1
+# Sprint 1
 voor sprint 1 hebben wij de taken zo verdeeld:
 Jero: Crud maken voor taken en database aanpassen op taken tabellen.
 Jamie: Volledige requirement document onderhouden/bespreken, map importeren functie.
