@@ -104,4 +104,8 @@ Mogelijke kwaliteitschecks (linting, security scans)
 # Voordelen
 Wij hebben gemerkt tijdens het aanhouden van deze branching model dat het wel fijn werkt en je duidelijk weet wat welke branch doet. Het is handig dat feature branches alleen features hebben en dat deze alleen naar development gepushed mogen worden. 
 
+Als er een fout in een branch zit is de hotfix branch daar een goede en makkelijke oplossing voor. Ook kan je atlijd van release of main code halen die moet namelijk zonder fouten zijn.
+
+
 # Nadelen
+Je kan niet zo makkelijk van een feature branch gelijk naar release of main toe volgens dit model en dit is niet zo handig werken.
