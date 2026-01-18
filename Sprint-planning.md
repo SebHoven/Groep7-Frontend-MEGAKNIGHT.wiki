@@ -6,6 +6,16 @@ korben: Frontend van verschillende pagina's, Leaderboard en erd
 Seb: Maken van unit tests, database gemaakt en project initialization. 
 Sidney: Frontend log in en pipeline.
 
+Dit zijn de bijbehorende requirements
+* 1. The system shall let teachers edit tasks - Jero
+* 2. The system shall let teachers create tasks - Jero
+* 3. The system shall let teachers delete tasks - Jero
+* 4. The system shall show when the task is completed - Seb
+* 5. The system shall let the teacher import a map of the schoolyard - Jamie
+* 6. The system shall display current xp and level on the leaderboard - Korben
+* 7. The system shall have a log in system - Sidney
+* 8. The system shall have a student or teacher account - Sidney
+
 # Sprint 2
 voor sprint 2 hebben wij de taken zo verdeeld:
 Jero: Frontend system en avatar pagina, Database gemaakt op ERD.
@@ -14,7 +24,7 @@ Korben: Taken aan taak toevoegen, Battlepass frontend, taak status, render.
 Seb: create taken frontend functionaliteit, task steps backend, crud groups backend, groups frontend.
 Sidney: register en login pagina's frontend, login en register controllers.
 
-* dit zijn de bijhoordende requirements
+ Dit zijn de bijhoordende requirements
 * •	The system shall let teachers create tasks. - Seb
 * •	The system shall let users see task steps to complete task. - Seb
 * •	The system shall let teachers to create and manage groups. - Seb
