@@ -106,6 +106,8 @@ Wij hebben gemerkt tijdens het aanhouden van deze branching model dat het wel fi
 
 Als er een fout in een branch zit is de hotfix branch daar een goede en makkelijke oplossing voor. Ook kan je atlijd van release of main code halen die moet namelijk zonder fouten zijn.
 
+Je kan makkelijk van de develop branch naar de release branch pushen en andersom. Het is handig dat de code op release werkt en geen fouten in staat. Ook is een voordeel dat de main de branch is met het huidige product. 
+
 
 # Nadelen
 Je kan niet zo makkelijk van een feature branch gelijk naar release of main toe volgens dit model en dit is niet zo handig werken.
