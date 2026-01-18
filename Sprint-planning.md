@@ -41,8 +41,8 @@ Sidney: register en login pagina's frontend, login en register controllers.
 * 	The system shall show the battlepass page. - Korben
 * 	The system shall let users log in as a teacher or a student. - Sidney
 * 	The system shall let users log in and register. - Sidney
-*       The system shall let the teacher import a map of the schoolyard - Jamie
-*       The system shall show students which avatar items are unlocked since their last login - Jero
+*       The system shall let the teacher import a map of the schoolyard. - Jamie
+*       The system shall show students which avatar items are unlocked since their last login. - Jero
      
 
 
