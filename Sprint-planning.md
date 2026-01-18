@@ -7,14 +7,14 @@ Seb: Maken van unit tests, database gemaakt en project initialization.
 Sidney: Frontend log in en pipeline.
 
 Dit zijn de bijbehorende requirements
-* 1. The system shall let teachers edit tasks - Jero
-* 2. The system shall let teachers create tasks - Jero
-* 3. The system shall let teachers delete tasks - Jero
-* 4. The system shall show when the task is completed - Seb
-* 5. The system shall let the teacher import a map of the schoolyard - Jamie
-* 6. The system shall display current xp and level on the leaderboard - Korben
-* 7. The system shall have a log in system - Sidney
-* 8. The system shall have a student or teacher account - Sidney
+*  The system shall let teachers edit tasks - Jero
+*  The system shall let teachers create tasks - Jero
+*  The system shall let teachers delete tasks - Jero
+*  The system shall show when the task is completed - Seb
+*  The system shall let the teacher import a map of the schoolyard - Jamie
+*  The system shall display current xp and level on the leaderboard - Korben
+*  The system shall have a log in system - Sidney
+*  The system shall have a student or teacher account - Sidney
 
 # Sprint 2
 voor sprint 2 hebben wij de taken zo verdeeld:
