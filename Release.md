@@ -14,3 +14,5 @@ https://groep7-frontend-megaknight.onrender.com/register
 
 
 Wij hebben geleerd als groep dat je het beste altijd een plan kan maken van te voren en je kan aanhouden aan dat plan. Wij zijn er achter gekomen dat bij sprint 1 wij ook wel een release konden maken ook al hadden wij nog niet zo veel frontend. Dit zou ons meer feedback hebben gegeven en ons uiteindelijk veel hebben geholpen met het maken van onze app.
+
+Meer informatie over elke sprint en release staat in onze sprint reports waarin eigenlijk alles wordt uitgelegd.
