@@ -1,2 +1,2 @@
 ## Sequence Diagram
-<img width="1110" height="1302" alt="image" src="https://github.com/user-attachments/assets/5d1036f8-ec66-447c-8a44-939f0201fa75" />
+<img width="1332" height="1372" alt="image" src="https://github.com/user-attachments/assets/0a872d8d-635c-4528-a5e1-57d6320668b8" />
